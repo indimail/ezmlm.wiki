@@ -60,10 +60,10 @@ If *dir**/public*** does not exist, **ezmlm-manage** rejects all archive
 retrieval attempts.
 
 # SEE ALSO
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-make.1),
-[ezmlm-return(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-return.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-send.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-unsub.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm/wiki/ezmlm.5),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-make.1),
+[ezmlm-return(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-return.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-send.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-unsub.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm/wiki/ezmlm.5),
 qmail-command(8)

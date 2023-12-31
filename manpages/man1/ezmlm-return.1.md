@@ -38,12 +38,12 @@ Probe bounce. A probe from **ezmlm-warn** bounced. **ezmlm-return** will
 remove *box**@***domain** from the mailing list.
 
 # SEE ALSO
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-manage.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-make.1),
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-send.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-unsub.1),
-[ezmlm-warn(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-warn.1),
-[ezmlm-weed(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-weed.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm/wiki/ezmlm.5),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-manage.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-make.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-send.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-unsub.1),
+[ezmlm-warn(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-warn.1),
+[ezmlm-weed(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-weed.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm/wiki/ezmlm.5),
 qmail-command(8)

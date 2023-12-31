@@ -90,5 +90,5 @@ Non-MIME form:
        THIS IS A WARNING MESSAGE ONLY
 
 # SEE ALSO
-[ezmlm-return(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-return.1),
+[ezmlm-return(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-return.1),
 qmail-command(8)

@@ -27,5 +27,5 @@ Commands are permitted in the subject line.
 A Subject line is not required.
 
 # SEE ALSO
-[ezmlm-send(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-send.1),
+[ezmlm-send(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-send.1),
 qmail-command(8)

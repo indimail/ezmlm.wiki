@@ -16,6 +16,6 @@ addresses in a mailing list are under the control of a possibly
 malicious remote user. **ezmlm-list** does not strip control characters.
 
 # SEE ALSO
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-unsub.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm/wiki/ezmlm.5),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-unsub.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm/wiki/ezmlm.5),

@@ -23,7 +23,7 @@ rejects the message if there is already a **Mailing-List** field.
 *dir**/headerremove***.
 
 **ezmlm-send** does not distribute bounce messages: if the environment
-variable **SENDER** is set, and is either empty or **#@\[\]**,
+variable **SENDER** is set, and is either empty or **\#@\[\]**,
 **ezmlm-send** rejects the message.
 
 # SUBLISTS
@@ -41,9 +41,9 @@ Second, **ezmlm-send** demands that the message already have a
 Third, **ezmlm-send** does not add its own **Mailing-List** field.
 
 # SEE ALSO
-[ezmlm-manage(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-manage.1),
-[ezmlm-make(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-make.1),
-[ezmlm-sub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-sub.1),
-[ezmlm-unsub(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-unsub.1),
-[ezmlm-reject(1)](https://github.com/mbhangui/ezmlm/wiki/ezmlm-reject.1),
-[ezmlm(5)](https://github.com/mbhangui/ezmlm/wiki/ezmlm.5),
+[ezmlm-manage(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-manage.1),
+[ezmlm-make(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-make.1),
+[ezmlm-sub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-sub.1),
+[ezmlm-unsub(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-unsub.1),
+[ezmlm-reject(1)](https://github.com/indimail/ezmlm/wiki/ezmlm-reject.1),
+[ezmlm(5)](https://github.com/indimail/ezmlm/wiki/ezmlm.5),
